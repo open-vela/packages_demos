@@ -1,0 +1,9 @@
+if(CONFIG_AI_HELLO)
+  nuttx_add_application(
+    MODULE ${CONFIG_AI_HELLO}
+    NAME ${CONFIG_AI_HELLO_PROGNAME}
+    SRCS ai_hello_main.c
+    INCLUDE_DIRECTORIES ${NUTTX_APPS_DIR}/packages/ai_agent/include
+    STACKSIZE ${CONFIG_AI_HELLO_STACKSIZE}
+    PRIORITY ${CONFIG_AI_HELLO_PRIORITY})
+endif()
