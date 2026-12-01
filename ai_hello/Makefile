@@ -1,0 +1,12 @@
+include $(APPDIR)/Make.defs
+
+PROGNAME  = $(CONFIG_AI_HELLO_PROGNAME)
+PRIORITY  = $(CONFIG_AI_HELLO_PRIORITY)
+STACKSIZE = $(CONFIG_AI_HELLO_STACKSIZE)
+MODULE    = $(CONFIG_AI_HELLO)
+
+CFLAGS += ${INCDIR_PREFIX}$(APPDIR)/packages/ai_agent/include
+
+MAINSRC = ai_hello_main.c
+
+include $(APPDIR)/Application.mk

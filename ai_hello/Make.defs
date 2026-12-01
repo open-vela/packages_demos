@@ -1,0 +1,3 @@
+ifneq ($(CONFIG_AI_HELLO),)
+CONFIGURED_APPS += $(APPDIR)/packages/demos/ai_hello
+endif
